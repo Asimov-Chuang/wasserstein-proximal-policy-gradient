@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/
+results/
+WPGI-ER-Results/
+*.log
+*.tmp
+*.swp

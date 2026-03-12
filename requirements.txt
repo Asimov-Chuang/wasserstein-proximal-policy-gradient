@@ -1,0 +1,6 @@
+gymnasium
+gymnasium-robotics
+numpy
+PyYAML
+stable_baselines3
+torch
